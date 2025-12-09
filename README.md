@@ -16,16 +16,35 @@ Este projeto visa auxiliar uma ONG de ensino de inglês a otimizar o atendimento
 
 ## Como Executar
 
-Instale as dependencias
+### Instalação
+Instale as dependencias python
 
 ```
+cd backend/
+python3 -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Para executar o chat utilize o seguinte comando:
+Instale as dependencias react
 
 ```
-chainlit run app.py -w
+cd frontend/
+npm install
+```
+
+### Executando
+Para rodar o servidor, faça:
+
+```
+cd backend/
+uvicorn server:app --reload --port 8000
+```
+
+Para executar o frontend (disponibilizado em http://localhost:5173/):
+```
+cd frontend/
+npm run dev
 ```
 
 Para executar o dashboard utilize o comando:

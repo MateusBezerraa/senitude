@@ -21,7 +21,7 @@
   },
   {
     "id": "localizacao",
-    "palavras_chave": ["fica", "endereco", "local", "chegar", "mapa", "rua", "bairro"],
+    "palavras_chave": ["fica", "localizacao", "endereco", "local", "chegar", "mapa", "rua", "bairro"],
     "resposta": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro."
   },
   {

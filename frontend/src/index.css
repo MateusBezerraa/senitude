@@ -1,0 +1,329 @@
+:root{
+  --c-primary: #3b448c;
+  --c-accent-1: #ff66b3;
+  --c-accent-2: #ff7f00;
+  --c-accent-3: #7200ff;
+  --c-accent-4: #00eaff;
+  --c-green: #4bb05f;
+  --c-yellow: #fdc300;
+  --c-bg: #fdece4;
+  --text: #222;
+  --muted: #6b6b6b;
+}
+
+* { box-sizing: border-box; }
+html,body,#root { height:100%; margin:0; font-family: "Source Sans 3", "Source Sans Pro", Arial, sans-serif; color:var(--text); background: white; }
+
+.app {
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+  background: linear-gradient(180deg, rgba(59,68,140,0.04) 0%, rgba(255,255,255,1) 100%);
+  position: relative;
+  z-index: 1;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+
+/* Header */
+.header {
+  background: var(--c-primary);
+  color: white;
+  padding: 14px 20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  box-shadow: 0 2px 6px rgba(59,68,140,0.12);
+}
+
+/* Chat container */
+.container {
+  display:flex;
+  flex:1;
+  align-items:flex-end;
+  justify-content:center;
+  padding: 20px;
+}
+
+.chat {
+  width:100%;
+  max-width:900px;
+  height: calc(100vh - 130px);
+  display:flex;
+  flex-direction:column;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15,15,15,0.06);
+  overflow: hidden;
+  position: relative;
+}
+
+/* subtle brand grafismo in corner */
+.chat .grafismo {
+  position:absolute;
+  right:-10%;
+  bottom:-10%;
+  width:45%;
+  opacity:0.08;
+  pointer-events:none;
+}
+
+/* message list */
+.messages {
+  padding: 20px;
+  overflow-y: auto;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap: 12px;
+}
+
+/* message bubbles */
+.msg {
+  max-width:75%;
+  padding: 12px 14px;
+  border-radius: 16px;
+  line-height:1.3;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.msg.user {
+  margin-left: auto;
+  background: linear-gradient(135deg, #00eaff, #77c7c8);
+  color: #043939;
+  border-radius: 18px 18px 6px 18px;
+}
+
+.msg.bot {
+  margin-right: auto;
+  background: #fdece4;
+  color: #333;
+  border-radius: 18px 18px 18px 6px;
+}
+
+
+/* input area */
+.input-area {
+  padding: 14px;
+  border-top: 1px solid #f0f0f0;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  background: linear-gradient(180deg, rgba(250,250,250,0.6), rgba(255,255,255,0.9));
+}
+
+.input {
+  flex:1;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+.input textarea {
+  width:100%;
+  min-height:44px;
+  max-height:140px;
+  resize:vertical;
+  padding:10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e7e7e7;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.btn-send {
+  background: var(--c-accent-1);
+  color: white;
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow: 0 6px 18px rgba(255,102,179,0.18);
+}
+.btn-send:disabled { opacity:0.6; cursor:not-allowed; }
+
+/* small */
+.small { font-size: 13px; color:var(--text); }
+
+
+/* Fundo decorado da área principal */
+.chat {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elementos gráficos flutuantes */
+.decor {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.12;
+  z-index: 0;
+}
+
+.decor.top-left {
+  top: -10px;
+  left: -10px;
+  width: 160px;
+  transform: scale(2);
+  transform: rotate(90deg);
+}
+
+.decor.top-right {
+  top: -10px;
+  right: -10px;
+  width: 140px;
+  transform: scale(2);
+  
+}
+
+.decor.bottom-left {
+  bottom: -10px;
+  left: -5px;
+  width: 170px;
+  transform: scale(10);
+  /* transform: rotate(0deg); */
+}
+
+/* Garantir que o conteúdo fique acima dos grafismos */
+.messages,
+.input-area {
+  position: relative;
+  z-index: 2;
+}
+
+
+.logo {
+  width: 44px;
+  height: 44px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+}
+
+/* Linha decorativa no fundo */
+.bg-line {
+  position: fixed;
+  top: -850px;
+  right: -200px;         /* melhor que left nesse caso */
+  width: 900px;          /* tamanho controlado */
+  height: auto;
+  opacity: 0.25;         /* mais suave no fundo */
+  z-index: -1;           /* força ficar atrás de tudo */
+  pointer-events: none;
+  
+  transform: rotate(25deg) scale(3.0);
+}
+
+/* --- Estilos do Dashboard --- */
+
+.dashboard-content {
+  background: white;
+  width: 100%;
+  max-width: 1000px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15,15,15,0.06);
+  margin-top: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: var(--c-bg); /* Usando a cor de fundo rosada do chat */
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.stat-card h3 { margin: 0 0 10px 0; font-size: 1rem; color: var(--muted); }
+.stat-card .number { font-size: 2rem; font-weight: 700; color: var(--c-primary); }
+
+/* Tabela */
+.table-container { overflow-x: auto; }
+.log-table { width: 100%; border-collapse: collapse; text-align: left; }
+
+.log-table th {
+  background: #f4f4f4;
+  padding: 12px;
+  border-bottom: 2px solid #ddd;
+  font-weight: 600;
+  color: var(--c-primary);
+}
+
+.log-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+.log-table tr:hover { background-color: #fafafa; }
+
+/* Badges */
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.badge.success { background: #e6fffa; color: #00a080; }
+.badge.warn { background: #fff5f5; color: #e53e3e; }
+
+/* --- Atualizações do Dashboard (Gráficos) --- */
+
+/* Cria um grid: Esquerda (Cards) | Direita (Gráfico) */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Coluna do gráfico é 2x maior */
+  gap: 20px;
+}
+
+/* Em telas pequenas (celular), vira uma coluna só */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stats-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.chart-card {
+  background: white;
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.chart-card h3 {
+  margin: 0 0 20px 0;
+  font-size: 1.1rem;
+  color: var(--c-primary);
+}

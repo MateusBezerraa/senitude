@@ -1,0 +1,282 @@
+[
+    {
+        "data": "2025-11-17 17:46:47",
+        "pergunta_usuario": "teste teste teste",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 40
+    },
+    {
+        "data": "2025-11-17 17:47:14",
+        "pergunta_usuario": "onde fica",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-11-17 17:47:21",
+        "pergunta_usuario": "como entrar para cursar as aulas",
+        "resposta_bot": "📝 **Sobre as Inscrições:**\nAs matrículas para novas turmas abrem sempre em **Janeiro e Julho**.\n\nÉ necessário trazer RG, CPF e comprovante de residência para fazer o cadastro presencial.",
+        "intencao": "inscricao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-11-17 17:47:36",
+        "pergunta_usuario": "quanto custa as aulas?",
+        "resposta_bot": "💰 **O curso é 100% gratuito!**\nNossa ONG oferece as aulas sem custo para alunos de baixa renda.",
+        "intencao": "custo",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 11:34:24",
+        "pergunta_usuario": "me conte sobre os horários",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 42
+    },
+    {
+        "data": "2025-12-08 11:34:36",
+        "pergunta_usuario": "horário",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 13:56:45",
+        "pergunta_usuario": "horário",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 14:12:01",
+        "pergunta_usuario": "bom dia",
+        "resposta_bot": "Olá! Sou o assistente virtual da ONG. Posso tirar dúvidas sobre **inscrições**, **horários**, **certificados** e **valores**. O que deseja saber?",
+        "intencao": "saudacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 14:17:11",
+        "pergunta_usuario": "aaa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 57
+    },
+    {
+        "data": "2025-12-08 14:42:47",
+        "pergunta_usuario": "devo dar dez para todo mundo?",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 32
+    },
+    {
+        "data": "2025-12-08 14:42:52",
+        "pergunta_usuario": "hórario",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 14:50:50",
+        "pergunta_usuario": "bom dia, como vai você?",
+        "resposta_bot": "Olá! Sou o assistente virtual da ONG. Posso tirar dúvidas sobre **inscrições**, **horários**, **certificados** e **valores**. O que deseja saber?",
+        "intencao": "saudacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 14:52:41",
+        "pergunta_usuario": "qual é o custo do curso?",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 38
+    },
+    {
+        "data": "2025-12-08 14:52:50",
+        "pergunta_usuario": "me diga o preço do cursp",
+        "resposta_bot": "💰 **O curso é 100% gratuito!**\nNossa ONG oferece as aulas sem custo para alunos de baixa renda.",
+        "intencao": "custo",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 14:58:43",
+        "pergunta_usuario": "batatas são azuis?",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 40
+    },
+    {
+        "data": "2025-12-08 15:21:32",
+        "pergunta_usuario": "horário",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 15:21:35",
+        "pergunta_usuario": "aula",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 15:21:38",
+        "pergunta_usuario": "custo",
+        "resposta_bot": "💰 **O curso é 100% gratuito!**\nNossa ONG oferece as aulas sem custo para alunos de baixa renda.",
+        "intencao": "custo",
+        "confianca": 80
+    },
+    {
+        "data": "2025-12-08 15:21:44",
+        "pergunta_usuario": "Olá",
+        "resposta_bot": "Olá! Sou o assistente virtual da ONG. Posso tirar dúvidas sobre **inscrições**, **horários**, **certificados** e **valores**. O que deseja saber?",
+        "intencao": "saudacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 15:21:49",
+        "pergunta_usuario": "valores",
+        "resposta_bot": "💰 **O curso é 100% gratuito!**\nNossa ONG oferece as aulas sem custo para alunos de baixa renda.",
+        "intencao": "custo",
+        "confianca": 83
+    },
+    {
+        "data": "2025-12-08 15:21:53",
+        "pergunta_usuario": "certificados",
+        "resposta_bot": "🎓 **Sobre o Certificado:**\nAo final do curso, emitimos um certificado de conclusão de curso livre (válido como horas complementares), mas **não** possuímos vínculo direto com o MEC para cursos de graduação.",
+        "intencao": "certificado",
+        "confianca": 96
+    },
+    {
+        "data": "2025-12-08 19:17:26",
+        "pergunta_usuario": "teste",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 40
+    },
+    {
+        "data": "2025-12-08 19:18:02",
+        "pergunta_usuario": "aaaaa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 44
+    },
+    {
+        "data": "2025-12-08 19:18:05",
+        "pergunta_usuario": "aaaaa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 44
+    },
+    {
+        "data": "2025-12-08 19:18:06",
+        "pergunta_usuario": "aqaa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 50
+    },
+    {
+        "data": "2025-12-08 19:18:06",
+        "pergunta_usuario": "aa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 67
+    },
+    {
+        "data": "2025-12-08 19:18:07",
+        "pergunta_usuario": "aa",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 67
+    },
+    {
+        "data": "2025-12-08 19:32:07",
+        "pergunta_usuario": "qual o dia da matricula",
+        "resposta_bot": "📝 **Sobre as Inscrições:**\nAs matrículas para novas turmas abrem sempre em **Janeiro e Julho**.\n\nÉ necessário trazer RG, CPF e comprovante de residência para fazer o cadastro presencial.",
+        "intencao": "inscricao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:37:47",
+        "pergunta_usuario": "ahaha",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 60
+    },
+    {
+        "data": "2025-12-08 19:52:56",
+        "pergunta_usuario": "qual a localização da minha aula?",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:53:05",
+        "pergunta_usuario": "qual o local?",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:53:14",
+        "pergunta_usuario": "endereço",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:53:16",
+        "pergunta_usuario": "endereço",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:53:35",
+        "pergunta_usuario": "o curso tem certificado?",
+        "resposta_bot": "🎓 **Sobre o Certificado:**\nAo final do curso, emitimos um certificado de conclusão de curso livre (válido como horas complementares), mas **não** possuímos vínculo direto com o MEC para cursos de graduação.",
+        "intencao": "certificado",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 19:53:39",
+        "pergunta_usuario": "onde vejo minha nota?",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 41
+    },
+    {
+        "data": "2025-12-08 20:33:04",
+        "pergunta_usuario": "qual o horario das aulas?",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 20:34:37",
+        "pergunta_usuario": "qual o local",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 20:35:55",
+        "pergunta_usuario": "localização",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 20:40:39",
+        "pergunta_usuario": "qual o horario das aulas?",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-08 20:40:50",
+        "pergunta_usuario": "qual a localização",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    }
+]

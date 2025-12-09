@@ -1,4 +1,34 @@
-.chainlit
-.files
-.venv
-__pycache__
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+venv/
+pip-log.txt
+
+# Chainlit
+.chainlit/
+
+# Node / React / Vite
+node_modules/
+dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Files internas
+.files/
+
+# SQLite / local db
+*.sqlite
+*.db
