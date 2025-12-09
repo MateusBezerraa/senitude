@@ -55,19 +55,9 @@ streamlit run dashboard.py
 
 ## 🛠️ Stack Tecnológica
 
-A solução foi construída priorizando **Python** e simplicidade de implementação:
-
-* **Interface de Chat:** [Chainlit](https://docs.chainlit.io)
+* **Backend:** Python
+* **Frontend:** React
+* **Chat:** [Chainlit](https://docs.chainlit.io)
 * **Dashboard:** [Streamlit](https://streamlit.io)
 * **Processamento de Texto:** FuzzyWuzzy + Python-Levenshtein (Matching de String)
-* **Persistência de Dados:** Arquivos JSON (Local Storage para o MVP)
-
-## 📂 Estrutura do Projeto
-
-```bash
-bot-ong/
-├── app.py              # Código principal do Chatbot (Chainlit)
-├── dashboard.py        # Código do Painel Administrativo (Streamlit)
-├── regras.json         # "Cérebro" do bot: Banco de perguntas e respostas
-├── historico.json      # Log automático das conversas (Gerado automaticamente)
-└── requirements.txt    # Dependências do projeto
+* **Persistência de Dados:** Arquivos JSON (Local Storage)
