@@ -1,8 +1,5 @@
 # Chatbot - Cidadão Pró-Mundo
 
-> ⚠️ **AVISO: VERSÃO DRAFT / MVP**
->
-> Este projeto é um protótipo funcional desenvolvido para validar a solução de atendimento automatizado da ONG. A arquitetura atual foca em simplicidade e execução local. **Muitas funcionalidades, tecnologias e estruturas de dados estão sujeitas a alterações drásticas em versões futuras visando produção e escalabilidade.**
 
 ## Objetivo do Projeto
 
