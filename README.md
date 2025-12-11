@@ -44,17 +44,11 @@ cd frontend/
 npm run dev
 ```
 
-Para executar o dashboard utilize o comando:
-
-```
-streamlit run dashboard.py
-```
+Para acessar o Dashboard use o endpoint `/dashboard` (http://localhost:5173/dashboard)
 
 ## 🛠️ Stack Tecnológica
 
 * **Backend:** Python
 * **Frontend:** React
-* **Chat:** [Chainlit](https://docs.chainlit.io)
-* **Dashboard:** [Streamlit](https://streamlit.io)
 * **Processamento de Texto:** FuzzyWuzzy + Python-Levenshtein (Matching de String)
 * **Persistência de Dados:** Arquivos JSON (Local Storage)

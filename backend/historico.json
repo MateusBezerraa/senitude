@@ -278,5 +278,61 @@
         "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
         "intencao": "localizacao",
         "confianca": 100
+    },
+    {
+        "data": "2025-12-11 09:11:58",
+        "pergunta_usuario": "teste",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 40
+    },
+    {
+        "data": "2025-12-11 10:12:10",
+        "pergunta_usuario": "qual o horario das aulas?",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-11 10:12:18",
+        "pergunta_usuario": "o curso tem certificado?",
+        "resposta_bot": "🎓 **Sobre o Certificado:**\nAo final do curso, emitimos um certificado de conclusão de curso livre (válido como horas complementares), mas **não** possuímos vínculo direto com o MEC para cursos de graduação.",
+        "intencao": "certificado",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-11 10:12:37",
+        "pergunta_usuario": "onde são as aulas?",
+        "resposta_bot": "⏰ **Nossos Horários:**\nAs aulas ocorrem de **Segunda a Quinta**.\n- Manhã: 08h às 10h\n- Tarde: 14h às 16h\n- Noite: 19h às 21h",
+        "intencao": "horarios",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-11 10:12:45",
+        "pergunta_usuario": "qual a localização?",
+        "resposta_bot": "📍 **Nosso Endereço:**\nEstamos localizados na Rua das Flores, 123 - Centro.",
+        "intencao": "localizacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-11 10:26:37",
+        "pergunta_usuario": "teste",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 40
+    },
+    {
+        "data": "2025-12-11 10:27:13",
+        "pergunta_usuario": "oi",
+        "resposta_bot": "Olá! Sou o assistente virtual da ONG. Posso tirar dúvidas sobre **inscrições**, **horários**, **certificados** e **valores**. O que deseja saber?",
+        "intencao": "saudacao",
+        "confianca": 100
+    },
+    {
+        "data": "2025-12-11 10:27:16",
+        "pergunta_usuario": "tudo bem?",
+        "resposta_bot": "Desculpe, não entendi. Tente palavras mais simples ou contate a secretaria.",
+        "intencao": "nao_entendeu",
+        "confianca": 57
     }
 ]
